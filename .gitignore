@@ -361,3 +361,31 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Claude Code / AI & secrets
+.claude/
+.audit-key
+*.credentials.json
+.env
+.env.*
+
+# Documents & spreadsheets
+*.xlsx
+*.xls
+*.docx
+*.doc
+*.pdf
+*.hwp
+*.hwpx
+
+# Databases & binaries
+*.db
+*.mdb
+*.accdb
+*.sqlite
+*.sqlite3
+*.exe
+
+# Equipment captures & icons
+*.bmp
+*.ico
